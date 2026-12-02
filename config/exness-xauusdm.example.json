@@ -1,0 +1,27 @@
+{
+  "profile_name": "Exness XAUUSDm - illustrative only",
+  "broker_symbol_as_reported_by_user": "XAUUSDm",
+  "ea_chart_symbol": "Attach the EA to the exact symbol shown in Market Watch",
+  "suggested_initial_demo_inputs": {
+    "SignalTimeframe": "PERIOD_M15",
+    "RiskPercent": 0.25,
+    "MAPeriod": 21,
+    "RSIPeriod": 14,
+    "BuyRSIMin": 60.0,
+    "SellRSIMax": 40.0,
+    "TrendLookbackBars": 10,
+    "ATRPeriod": 14,
+    "StopATRMultiplier": 2.0,
+    "RewardRiskRatio": 2.0,
+    "TrailStartATR": 1.5,
+    "TrailDistanceATR": 1.0,
+    "MaxSpreadPoints": 0,
+    "MaxSpreadToATR": 0.15
+  },
+  "notes": [
+    "Example values are not broker-verified or performance-tested recommendations.",
+    "The spread ratio is a placeholder and may be unsuitable; observe actual spread before setting a limit.",
+    "Check symbol contract, volume step/minimum, tick size/value, sessions, costs, and stop levels in MT5.",
+    "This JSON is documentation only; the EA does not load it and it is not an MT5 .set file."
+  ]
+}

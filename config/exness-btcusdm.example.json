@@ -1,0 +1,27 @@
+{
+  "profile_name": "Exness BTCUSDm - illustrative only",
+  "broker_symbol_as_reported_by_user": "BTCUSDm",
+  "ea_chart_symbol": "Attach the EA to the exact symbol shown in Market Watch",
+  "suggested_initial_demo_inputs": {
+    "SignalTimeframe": "PERIOD_M15",
+    "RiskPercent": 0.25,
+    "MAPeriod": 21,
+    "RSIPeriod": 14,
+    "BuyRSIMin": 60.0,
+    "SellRSIMax": 40.0,
+    "TrendLookbackBars": 10,
+    "ATRPeriod": 14,
+    "StopATRMultiplier": 2.5,
+    "RewardRiskRatio": 2.0,
+    "TrailStartATR": 2.0,
+    "TrailDistanceATR": 1.5,
+    "MaxSpreadPoints": 0,
+    "MaxSpreadToATR": 0.15
+  },
+  "notes": [
+    "Example values are not broker-verified or performance-tested recommendations.",
+    "The spread ratio and ATR multipliers are placeholders, not a claim that the strategy suits BTC.",
+    "Check symbol contract, volume step/minimum, tick size/value, sessions, costs, and stop levels in MT5.",
+    "This JSON is documentation only; the EA does not load it and it is not an MT5 .set file."
+  ]
+}

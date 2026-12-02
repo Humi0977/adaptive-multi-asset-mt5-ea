@@ -1,0 +1,19 @@
+# MetaTrader compiled output and local/test artifacts
+*.ex5
+*.log
+*.cache
+*.tmp
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Tester reports, tick data, and local terminal files
+*.htm
+*.fxt
+*.hcc
+*.dat
+MQL5/Profiles/
+MQL5/Logs/
